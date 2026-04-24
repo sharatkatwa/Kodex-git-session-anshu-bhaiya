@@ -1,0 +1,5 @@
+Hello I am sharat 
+I am Learning advance github today
+
+git init => initialize empty git repo
+git status => to check branch,add,commit status
